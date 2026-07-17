@@ -1,3 +1,13 @@
+# Character and Word Counter
+
+A React application built with Vite that counts characters and words in real time.
+
+## Features
+
+- Character Counter
+- Word Counter
+- React + Vite
+<<<<<<< HEAD
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
@@ -14,3 +24,6 @@ The React Compiler is not enabled on this template because of its impact on dev 
 ## Expanding the ESLint configuration
 
 If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+=======
+# character-and-word-counter
+>>>>>>> 561deeed555e6f8aaacf8646a1a93cb961817de8
